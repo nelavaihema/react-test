@@ -1,25 +1,16 @@
-import logo from './logo.svg';
-import './App.css';
-
-function App() {
+import React from "react";
+function App(){
+  const arr=[1,2,3,4,5,6];
+  let max=arr[0];
+  for (let i=1;i<arr.length;i++){
+    if(arr[i]>max){
+      max=arr[i];
+    }
+  }
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div>
+      <h1>max:{max}</h1>
     </div>
   );
 }
-
 export default App;
